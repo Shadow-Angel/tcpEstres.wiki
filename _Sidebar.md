@@ -2,4 +2,5 @@
 
 *** 
 [Inicio](https://github.com/Shadow-Angel/tcpEstres/wiki/Inicio)
-[Inicio](https://github.com/Shadow-Angel/tcpEstres/wiki/Version)
+
+[Verion 1.0](https://github.com/Shadow-Angel/tcpEstres/wiki/Version-1.0)
