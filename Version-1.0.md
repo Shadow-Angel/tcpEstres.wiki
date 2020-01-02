@@ -1,0 +1,1 @@
+Notas de la version 1.0, las funcionalidades de la primera version del proyecto
